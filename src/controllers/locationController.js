@@ -7,7 +7,7 @@ exports.getLatestLocation = (req, res) => {
     SELECT *
     FROM locations
     WHERE patient_id = ?
-    ORDER BY created_at DESC
+    ORDER BY id DESC
     LIMIT 1
   `;
 
